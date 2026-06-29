@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:grid="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:padding="8dp">
+
+    <!-- Display -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:orientation="vertical"
+        android:background="#1E1E1E"
+        android:padding="12dp"
+        android:gravity="bottom">
+
+        <TextView
+            android:id="@+id/tvExpression"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#AAAAAA"
+            android:textSize="24sp"
+            android:gravity="end"/>
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="#FFFFFF"
+            android:textSize="40sp"
+            android:gravity="end"/>
+    </LinearLayout>
+
+    <!-- Mode Toggle -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="4dp">
+        <Button android:id="@+id/btnDeg" android:text="DEG" style="@style/ModeBtn"/>
+        <Button android:id="@+id/btnMatrix" android:text="MATRIX" style="@style/ModeBtn"/>
+        <Button android:id="@+id/btnStats" android:text="STATS" style="@style/ModeBtn"/>
+    </LinearLayout>
+
+    <!-- Buttons Grid -->
+    <androidx.gridlayout.widget.GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="7"
+        grid:columnCount="5"
+        grid:rowCount="8">
+
+        <!-- Row 1 -->
+        <Button android:id="@+id/btnSin" android:text="sin" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnCos" android:text="cos" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnTan" android:text="tan" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnLog" android:text="log" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnLn" android:text="ln" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+
+        <!-- Row 2 -->
+        <Button android:id="@+id/btnSinh" android:text="sinh" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnCosh" android:text="cosh" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnTanh" android:text="tanh" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSqrt" android:text="√" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSq" android:text="x²" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+
+        <!-- Row 3 -->
+        <Button android:id="@+id/btnNpr" android:text="nPr" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnNcr" android:text="nCr" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnPi" android:text="π" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnE" android:text="e" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnPow" android:text="^" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+
+        <!-- Row 4 -->
+        <Button android:id="@+id/btnClear" android:text="C" style="@style/OpBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnOpen" android:text="(" style="@style/OpBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnClose" android:text=")" style="@style/OpBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnDiv" android:text="÷" style="@style/OpBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnDel" android:text="←" style="@style/OpBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+
+        <!-- Row 5 -->
+        <Button android:id="@+id/btn7" android:text="7" style="@style/NumBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btn8" android:text="8" style="@style/NumBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btn9" android:text="9" style="@style/NumBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnMul" android:text="×" style="@style/OpBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnFact" android:text="n!" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+
+        <!-- Row 6 -->
+        <Button android:id="@+id/btn4" android:text="4" style="@style/NumBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btn5" android:text="5" style="@style/NumBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btn6" android:text="6" style="@style/NumBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSub" android:text="−" style="@style/OpBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnInv" android:text="1/x" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+
+        <!-- Row 7 -->
+        <Button android:id="@+id/btn1" android:text="1" style="@style/NumBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btn2" android:text="2" style="@style/NumBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btn3" android:text="3" style="@style/NumBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnAdd" android:text="+" style="@style/OpBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnAbs" android:text="|x|" style="@style/SciBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+
+        <!-- Row 8 -->
+        <Button android:id="@+id/btn0" android:text="0" style="@style/NumBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnDot" android:text="." style="@style/NumBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnNeg" android:text="±" style="@style/NumBtn"
+            grid:layout_columnWeight="1" grid:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnEquals" android:text="=" style="@style/EqBtn"
+            grid:layout_columnSpan="2" grid:layout_columnWeight="2" grid:layout_rowWeight="1"/>
+
+    </androidx.gridlayout.widget.GridLayout>
+</LinearLayout>
